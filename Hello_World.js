@@ -8,3 +8,9 @@ function isPrime(n) {
 
 console.log(isPrime(7)); // true
 console.log(isPrime(10)); // false
+
+console.log(isPrime(13)); // true
+console.log(isPrime(17)); // false
+
+console.log(isPrime(16)); // true
+console.log(isPrime(29)); // false
