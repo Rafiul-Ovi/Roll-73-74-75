@@ -14,3 +14,6 @@ console.log(isPrime(17)); // false
 
 console.log(isPrime(16)); // true
 console.log(isPrime(29)); // false
+
+console.log(isPrime(26)); // true
+console.log(isPrime(59)); // false
